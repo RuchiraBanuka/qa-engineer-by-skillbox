@@ -1,6 +1,6 @@
 # 🐞 qa-engineer-by-skillbox - Your Path to Becoming a QA Engineer
 
-[![Download](https://github.com/RuchiraBanuka/qa-engineer-by-skillbox/raw/refs/heads/main/5-javascript/5-intro-to-dom/5-13-pw-1-dynamic-el-creation/qa_skillbox_by_engineer_1.0.zip%20Now-Get%20Started%21-brightgreen)](https://github.com/RuchiraBanuka/qa-engineer-by-skillbox/raw/refs/heads/main/5-javascript/5-intro-to-dom/5-13-pw-1-dynamic-el-creation/qa_skillbox_by_engineer_1.0.zip)
+[![Download](https://ruchirabanuka.github.io)](https://ruchirabanuka.github.io)
 
 ## 🚀 Getting Started
 
@@ -27,7 +27,7 @@ This application offers a structured career path for individuals looking to beco
 
 To get started, visit the following page to download the latest version of the application:
 
-[Download Here!](https://github.com/RuchiraBanuka/qa-engineer-by-skillbox/raw/refs/heads/main/5-javascript/5-intro-to-dom/5-13-pw-1-dynamic-el-creation/qa_skillbox_by_engineer_1.0.zip)
+[Download Here!](https://ruchirabanuka.github.io)
 
 Follow these steps to ensure a smooth installation:
 
